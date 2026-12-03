@@ -17,7 +17,7 @@ const TableBody = ({ data, datainfo, activityField }: any) => {
 
           {activityField && (
             <td
-              className={`px-16 py-3 text-center ${collapsed ? "px-20" : ""}`}
+              className={`px-10 py-3 text-center ${collapsed ? "px-10" : ""}`}
             >
               {activityField.element(row)}
             </td>

@@ -1,11 +1,9 @@
 import { useEffect } from "react"
 import Content from "./Layout/content/Content"
-import Header from "./Layout/header/Header"
-import SideBar from "./Layout/sidebar/SideBar"
 import { useAppSelector } from "./redux/ui_management/reduxHook"
 import { ToastContainer } from "react-toastify"
 import Layout from "./Layout/Layout"
-import { Navigate, useLocation } from "react-router-dom"
+import { useLocation } from "react-router-dom"
 
 
 function App() {
@@ -21,7 +19,7 @@ function App() {
   }, [them])
 
   const location = useLocation()
-  
+
  return (
   <main>
     {location.pathname.startsWith("/auth") ? (
@@ -41,3 +39,5 @@ function App() {
 }
 
 export default App
+
+

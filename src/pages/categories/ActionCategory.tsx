@@ -11,9 +11,9 @@ import { Button } from "@/components/ui/button";
 import { DialogClose } from "@/components/ui/dialog";
 
 const ActionCategory = () => {
-  const [data, setData] = useState<CategoryType[]>([]);
+  const [data, setData] = useState<CategoryType[]>([]); 
   const [loading, setLoading] = useState(true);
-  const [flag, setFlag] = useState<boolean>(false);
+  const [flag, setFlag] = useState<boolean>(false); 
   const [open, setOpen] = useState(false); 
 
   /////////////// get categoris /////////////
@@ -80,10 +80,10 @@ const ActionCategory = () => {
   }, [flag]);
 
 
-  ////////////////// dilog form /////////////////
+  ////////////////// dialog form /////////////////
   const categoryDialog = (
     <DialogDemo
-      open={open} // ✅ اضافه شد
+      open={open}
       onOpenChange={setOpen} 
       textbutton="افزودن دسته بندی"
       title="دسته بندی جدید"
@@ -149,9 +149,8 @@ const ActionCategory = () => {
 
 
 
-  ///// delet ////
 
-  
+
 
   return (
     <CategoriTable

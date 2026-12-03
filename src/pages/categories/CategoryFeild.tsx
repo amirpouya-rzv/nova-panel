@@ -21,7 +21,16 @@ export const datainfo = [
   render: (value: number) => value === 1 
     ? <span className="text-green-500">✓ بله</span> 
     : <span className="text-rose-500">✗ خیر</span>
-},];
+},
+{ 
+  field: "image", 
+  title: "تصویر",
+  render: (value: string) => value 
+    ? <img src={`https://ecomadminapi.azhadev.ir/${value}`} alt="تصویر" className="w-auto h-auto rounded-xl object-cover" />
+    : <span className="text-gray-400">-</span>
+},
+
+];
 
 export const activityField = {
   title: "عملیات",
